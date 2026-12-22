@@ -477,7 +477,7 @@ This build system follows the licenses of its components:
 - oneTBB: Apache 2.0
 - oneDNN: Apache 2.0
 
-Build scripts and configuration: MIT License
+SWORD-owned original build scripts and configuration: [SWORD Restricted Source Licence v1.2 (SRSL-1.2)](LICENSE). Valid licence grants for previously distributed copies remain unchanged. The component licences listed above are unchanged.
 
 ## References
 
